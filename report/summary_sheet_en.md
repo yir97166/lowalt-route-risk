@@ -1,6 +1,4 @@
-# One-page summary sheet (A4)
-
-%% 文档标题 Distance for Exposure — a reproducible 2D route-planning prototype for low-altitude cargo in Shenzhen
+# Distance for Exposure — a reproducible 2D route-planning prototype for low-altitude cargo in Shenzhen
 
 %% 作者 Yihao Yang · College of Air Traffic Management, Civil Aviation University of China · v1.0 · 2026-11-30
 
