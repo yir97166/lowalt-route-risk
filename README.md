@@ -20,17 +20,17 @@ The answer is computed, not asserted: a 200 m grid over central-western Shenzhen
 
 ## At a glance
 
-| Item | Value | Where |
-|---|---|---|
-| Study area / grid | 25 × 19 km, 200 m, 12,544 cells (EPSG:32649) | `configs/aoi.yaml` |
-| Population | WorldPop 2020, 100 m constrained, aggregated to 200 m | `data/raw/worldpop/` (not in repo) |
-| Hard no-fly | Bao'an clearance corridor (10 km sides, 20 km ends) + 2 illustrative polygons; 4,982 cells (39.72%) | `src/mask.py` |
-| Core OD | Luohu → Futian, 7.014 km, detour ratio 1.0508, 0 hard crossings | `results/baseline.csv` |
-| λ = 1 route | 7.511 km (+7.09%), C 3,922.2 → 2,625.9 (−33.05%) | `results/compare.csv` |
-| Mechanism split | equal-length re-selection −17.4%; genuine detour a further −19.0% (not additive) | `results/pareto_routes.csv` |
-| λ sweep | 81 values, 3 distinct solutions, first re-selection at 0.025, first detour at 0.825 (interval [0.800, 0.825]) | `results/pareto_routes.csv` |
-| Batch (5 corridor-outside ODs) | e.g. Longhua–Futian +8.51% / −35.38%; Futian–Luohu +7.09% / −28.05% | `results/od_summary.csv` |
-| Verification | 69 tests; 12-step pipeline ≈ 124 s on the development machine | `tests/`, `logs/` |
+| Item | Value |
+|---|---|
+| Study area / grid | 25 × 19 km, 200 m, 12,544 cells, EPSG:32649 (`configs/aoi.yaml`) |
+| Population | WorldPop 2020, 100 m constrained, aggregated to 200 m (`data/raw/worldpop/`, not in repo) |
+| Hard no-fly | Bao'an clearance corridor (10 km sides, 20 km ends) + 2 illustrative polygons; 4,982 cells (39.72%) (`src/mask.py`) |
+| Core OD | Luohu → Futian, 7.014 km, detour ratio 1.0508, 0 hard crossings (`results/baseline.csv`) |
+| λ = 1 route | 7.511 km (+7.09%), C 3,922.2 → 2,625.9 (−33.05%) (`results/compare.csv`) |
+| Mechanism split | equal-length re-selection −17.4%; genuine detour a further −19.0%, not additive (`results/pareto_routes.csv`) |
+| λ sweep | 81 values, 3 solutions, first re-selection 0.025, first detour 0.825 (interval [0.800, 0.825]) |
+| Batch (5 ODs) | Longhua–Futian +8.51% / −35.38%; Futian–Luohu +7.09% / −28.05% (`results/od_summary.csv`) |
+| Verification | 69 tests; 12-step pipeline ≈ 124 s (`tests/`, `logs/`) |
 
 `C` is a **proxy** in “proxy-metres”: the sum of edge length × mean exposure of its two end cells. It is a relative index, not a probability of harm and not a casualty estimate.
 
@@ -89,18 +89,18 @@ Synthetic mode writes into the same `results/` directory and overwrites real-dat
 
 ## Repository layout
 
-```
-configs/                 aoi.yaml (Shenzhen), aoi_guangzhou.yaml, od pairs, thresholds
-src/                     config, grid, data, mask, graph, router, metrics, viz, cli, runlog
-scripts/                 one-shot pipeline steps, report builders, manifests
-tests/                   risk, grid, mask, router, metrics, graph, cli, data (69 tests)
-data/raw/                external inputs (WorldPop, AIP charts, notices) — not redistributed
-results/                 CSV tables referenced by the report
-figures/                 Chinese-label archive figures + figures/report_en (English)
-report/                  Chinese report, English report, summary sheet, storyboard, formats
-docs/                    specification, assumptions, decisions, reviews, guides
-logs/                    run logs with provenance (commit, data path, bytes, SHA256)
-```
+| Path | Contents |
+|---|---|
+| `configs/` | `aoi.yaml` (Shenzhen), `aoi_guangzhou.yaml`, OD pairs, thresholds |
+| `src/` | config, grid, data, mask, graph, router, metrics, viz, cli, runlog |
+| `scripts/` | one-shot pipeline steps, report builders, manifests |
+| `tests/` | risk, grid, mask, router, metrics, graph, cli, data (69 tests) |
+| `data/raw/` | external inputs (WorldPop, AIP charts, notices), not redistributed |
+| `results/` | CSV tables referenced by the report |
+| `figures/` | Chinese-label archive figures + `figures/report_en` (English) |
+| `report/` | Chinese report, English report, summary sheet, storyboard, formats |
+| `docs/` | specification, assumptions, decisions, reviews, guides |
+| `logs/` | run logs with provenance (commit, data path, bytes, SHA256) |
 
 ## Documentation index
 
