@@ -121,7 +121,7 @@ Synthetic mode writes into the same `results/` directory and overwrites real-dat
 | `docs/ownership_and_use.md` | What the project can and cannot be used for |
 | `docs/literature.md` | Annotated references (11 entries) |
 | `docs/daily_checklist.md` | Day-by-day checklist and evidence log |
-| `report/LowAlt-Route-Planning-Report-EN-v1.0.pdf` | 7-page English application report |
+| `report/LowAlt-Route-Planning-Report-EN-v1.1.pdf` | 7-page English application report (v1.1) |
 | `report/LowAlt-Summary-Sheet-EN-v1.0.pdf` | One-page A4 summary |
 
 ## Reproducibility and provenance

@@ -1,3 +1,5 @@
+> **Superseded.** The submitted report is `LowAlt-Route-Planning-Report-EN-v1.1.pdf` (2026-12-11). This Markdown preserves the v1.0 text and is kept for reference only.
+
 # Distance for Exposure: A Reproducible 2D Route-Planning Prototype for Low-Altitude Cargo in Shenzhen
 
 Yihao Yang  
